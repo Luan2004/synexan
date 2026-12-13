@@ -1,0 +1,45 @@
+# ─── SYNEXAN .gitignore ───────────────────────────────────────────────────────
+
+# Environment files — NEVER commit these
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ─── Backend ─────────────────────────────────────────────────────────────────
+backend/bin/
+backend/tmp/
+backend/build-errors.log
+backend/coverage.out
+backend/coverage.html
+backend/vendor/
+
+# ─── Frontend ─────────────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ─── Docker ───────────────────────────────────────────────────────────────────
+# (docker-compose files are committed)
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Security ─────────────────────────────────────────────────────────────────
+*.pem
+*.key
+*.crt
+*.pfx
